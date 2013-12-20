@@ -5,6 +5,7 @@
 	   list-messaging-targets [path-to-applicationContext.xml]
 	   dump-graph request-path [mime-type] [path-to-applicationContext.xml]
 	   backup-graphs filename [mime-type] [path-to-applicationContext.xml]
+	   restore-graphs filename [path-to-applicationContext.xml]
 	   message-graph request-path operation target [mime-type] [path-to-applicationContext.xml]
 	   message-graphs operation target [mime-type] [path-to-applicationContext.xml]
 	   migrate-graphs path-to-input-applicationContext.xml path-to-output-applicationContext.xml
