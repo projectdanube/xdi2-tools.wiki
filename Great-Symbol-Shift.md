@@ -1,18 +1,18 @@
 ## Introduction
 
-The "Great Symbol Shift" refers to a change to the XDI graph model in which context symbols have changed as follows:
+The **"Great Symbol Shift"** refers to a change to the XDI graph model in which context symbols have changed as follows:
 
-* @ -> +
-* + -> #
-* # -> @
+* **@ -> +**
+* **+ -> #**
+* **# -> @**
 
-This page describes how XDI graph can be migrated through the "Great Symbol Shift". While in simple cases search&replace operations may be used, in general the following processes are recommended instead.
+This page describes how XDI graph can be migrated through the Great Symbol Shift. While in simple cases search&replace operations may be used, in general the following processes are recommended instead.
 
 ## Resources
 
-The term "old XDI2" refers to an XDI2 server and/or graph that still uses the old symbols.
+The term **"old XDI2"** refers to an XDI2 server and/or graph that still uses the old symbols.
 
-The term "new XDI2" refers to an XDI2 server and/or graph that uses the new symbols.
+The term **"new XDI2"** refers to an XDI2 server and/or graph that uses the new symbols.
 
 The following links are useful for this process:
 * An instance of the "old XDI2" web tools: http://xdi2.projectdanube.org/pre-symbol-shift/
