@@ -22,7 +22,7 @@ The following links are useful for this process:
 
 ## Manual process
 
-If a single graph should be converted, the following process should be used:
+To convert a single graph, the following process should be used:
 
 1. Obtain a serialization of the "old XDI2" graph (either "XDI/JSON" or "XDI DISPLAY" format) in a text file or clipboard.
 1. For example, the graph can be copied out of an "old XDI2" admin web interface.
@@ -34,7 +34,7 @@ If a single graph should be converted, the following process should be used:
 
 ## Automatic process
 
-If all graphs known to an XDI2 server should be converted, the following process should be used:
+To convert all graphs known to an XDI2 server, the following process should be used:
 
 1. Deploy the xdi2-tools on the "old XDI2" server environment.
 1. xdi2-tools itself is agnostic to either "old XDI2" or "new XDI2", but make sure it is using the "old XDI2" core code base.
