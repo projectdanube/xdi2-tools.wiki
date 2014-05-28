@@ -39,11 +39,7 @@ To convert all graphs known to an XDI2 server, the following process should be u
 1. xdi2-tools itself is agnostic to either "old XDI2" or "new XDI2", but make sure it is using the "old XDI2" core code base.
 1. Make sure xdi2-tools has access to the "old XDI2" server applicationContext.xml configuration file(s), as well as to all the XDI2 plugins used by the server (e.g. xdi2-mongodb, xdi2-connector-facebook, etc).
 1. Make sure xdi2-tools has access to the persistence layer (e.g. MongoDB).
-1. Launch xdi2-tools with the following parameters: backup-graphs mybackup.zip text/xdilshift [path-to-applicationContext.xml]
-1. This should output the file mybackup.zip, containing serialized "new XDI2" graphs
-1. Look into the .zip file, make sure it contains the expected number of graphs, and open a few of them to see if they look good
+1. Launch xdi2-tools with the following parameters: rebuild-graphs text/xdilshift [path-to-applicationContext.xml]
+1. This should rebuild all graphs into the "old XDI2" server environment. If individual graphs cannot be restored, xdi2-tools should skip them and print an exception.
 1. Stop the XDI2 server, and migrate the "old XDI2" server environment to "new XDI2".
-1. Manually clear the contents of the persistence layer (e.g. MongoDB).
-1. Launch xdi2-tools with the following parameters: restore-graphs mybackup.zip [path-to-applicationContext.xml]
-1. This should restore all graphs into the "new XDI2" server environment. If individual graphs cannot be restored, xdi2-tools should skip them and print an exception.
-1. Stop and re-start the XDI2 server, and make sure everything looks good.
+1. Start the XDI2 server, and make sure everything looks good.
