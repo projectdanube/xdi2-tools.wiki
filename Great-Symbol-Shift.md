@@ -47,4 +47,4 @@ To convert all graphs known to an XDI2 server, the following process should be u
 1. Manually clear the contents of the persistence layer (e.g. MongoDB).
 1. Launch xdi2-tools with the following parameters: restore-graphs mybackup.zip [path-to-applicationContext.xml]
 1. This should restore all graphs into the "new XDI2" server environment. If individual graphs cannot be restored, xdi2-tools should skip them and print an exception.
-1. Stop and re-start the XDI2 server, and make sure everything looks good.
+1. Start the XDI2 server, and make sure everything looks good.
