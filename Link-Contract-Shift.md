@@ -19,9 +19,9 @@ The following links are useful for this process:
 * A snapshot of the "old XDI2" code base: https://github.com/projectdanube/xdi2/tree/snapshot-0.4-pre-link-contract-shift
 * The xdi2-tools: https://github.com/projectdanube/xdi2-tools
 
-## Manual process
+## Manual process 1 ("editing")
 
-To convert a single graph, the following process should be used:
+To convert a single not very large graph, the following process should be used.
 
 1. Obtain a serialization of the "old XDI2" graph (either "XDI/JSON" or "XDI DISPLAY" format) in a text file or clipboard.
 1. For example, the graph can be copied out of an "old XDI2" admin web interface.
@@ -30,6 +30,18 @@ To convert a single graph, the following process should be used:
 1. As output format, select "XDI DISPLAY LSHIFT", click Go.
 1. This returns the converted "new XDI2" graph.
 1. For example, the "new XDI2" graph can then be copied into a "new XDI2" admin web interface.
+
+## Manual process 2 ("messaging")
+
+For large graphs, this process should be used instead of manual process 1.
+
+1. Stop the XDI2 server.
+1. Migrate the "old XDI2" server environment to "new XDI2".
+1. Start the XDI2 server.
+1. Open the "new XDI2" admin web interface. It should have a function to execute arbitrary messages against a messaging target. Alternatively, it is also possible to send "real" messages using an XDI client.
+1. Using $del messages, remove 1. the /$is$ref/[+]!:0000 "I am" statement, and 2. all known link contracts in the graph.
+1. Restart the XDI2 server. The BootstrapInterceptor should recreate the standard link contracts.
+1. Manually recreate any non-standard link contracts using $set messages.
 
 ## Automatic process
 
