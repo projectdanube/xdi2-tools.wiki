@@ -14,8 +14,8 @@ This page describes how XDI graphs can be migrated through the Notation Shift.
 XDI DISPLAY "short notation" (abolished after the shift):
 
 <pre>
-[=]!:uuid:1111/[=]!:uuid:1111/($do$if$and$or/$true/({$msg}<$secret><$token><$valid>&/&/true))
-[=]!:uuid:1111/[=]!:uuid:1111/($do$if$and$or/$true/({$msg}<$sig><$valid>&/&/true))
+[=]!:uuid:1111/[=]!:uuid:1111/($do$if$and$or/$true/({$msg}&lt;$secret&gt;&lt;$token&gt;&lt;$valid&gt;&/&/true))
+[=]!:uuid:1111/[=]!:uuid:1111/($do$if$and$or/$true/({$msg}&lt;$sig&gt;&lt;$valid&gt;&/&/true))
 [=]!:uuid:1111/[=]!:uuid:1111/($do/$all/)
 [=]!:uuid:1111/[=]!:uuid:1111/($do$if$and/$true/({$from}/$is/[=]!:uuid:1111))
 </pre>
@@ -25,8 +25,8 @@ XDI DISPLAY "normal notation" (only valid notation after the shift):
 <pre>
 ([=]!:uuid:1111/[=]!:uuid:1111)$do/$all/
 ([=]!:uuid:1111/[=]!:uuid:1111)($do$if$and/$true){$from}/$is/[=]!:uuid:1111
-([=]!:uuid:1111/[=]!:uuid:1111)($do$if$and$or/$true){$msg}<$secret><$token><$valid>&/&/true
-([=]!:uuid:1111/[=]!:uuid:1111)($do$if$and$or/$true){$msg}<$sig><$valid>&/&/true
+([=]!:uuid:1111/[=]!:uuid:1111)($do$if$and$or/$true){$msg}&lt;$secret&gt;&lt;$token&gt;&lt;$valid&gt;&/&/true
+([=]!:uuid:1111/[=]!:uuid:1111)($do$if$and$or/$true){$msg}&lt;$sig&gt;&lt;$valid&gt;&/&/true
 </pre>
 
 XDI/JSON "short notation" (only valid notation after the shift):
@@ -47,8 +47,8 @@ XDI/JSON "short notation" (only valid notation after the shift):
       ],
       "$do$if$and$or/$true": [
         {
-          "{$msg}<$secret><$token><$valid>&/&": true,
-          "{$msg}<$sig><$valid>&/&": true
+          "{$msg}&lt;$secret&gt;&lt;$token&gt;&lt;$valid&gt;&/&": true,
+          "{$msg}&lt;$sig&gt;&lt;$valid&gt;&/&": true
         }
       ]
     }
@@ -66,8 +66,8 @@ XDI/JSON "normal notation" (abolished after the shift):
   "([=]!:uuid:1111/[=]!:uuid:1111)($do$if$and/$true){$from}/$is": [
     "([=]!:uuid:1111/[=]!:uuid:1111)($do$if$and/$true)[=]!:uuid:1111"
   ],
-  "([=]!:uuid:1111/[=]!:uuid:1111)($do$if$and$or/$true){$msg}<$secret><$token><$valid>&/&": true,
-  "([=]!:uuid:1111/[=]!:uuid:1111)($do$if$and$or/$true){$msg}<$sig><$valid>&/&": true
+  "([=]!:uuid:1111/[=]!:uuid:1111)($do$if$and$or/$true){$msg}&lt;$secret&gt;&lt;$token&gt;&lt;$valid&gt;&/&": true,
+  "([=]!:uuid:1111/[=]!:uuid:1111)($do$if$and$or/$true){$msg}&lt;$sig&gt;&lt;$valid&gt;&/&": true
 }
 </pre>
 
@@ -83,7 +83,7 @@ The following links are useful for this process:
 * A snapshot of the "old XDI2" code base: https://github.com/projectdanube/xdi2/tree/snapshot-0.5-pre-link-contract-shift
 * The xdi2-tools: https://github.com/projectdanube/xdi2-tools
 
-## Client considerations
+## Client considerations
 
 For XDI clients the following considerations apply:
 
