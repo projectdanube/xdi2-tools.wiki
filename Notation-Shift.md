@@ -83,6 +83,13 @@ The following links are useful for this process:
 * A snapshot of the "old XDI2" code base: https://github.com/projectdanube/xdi2/tree/snapshot-0.5-pre-link-contract-shift
 * The xdi2-tools: https://github.com/projectdanube/xdi2-tools
 
+## Client considerations
+
+For XDI clients the following considerations apply:
+
+1. XDI clients have to make sure they are sending XDI messages in either one of the supported formats after the shift, i.e. either what used be XDI DISPLAY "normal notation", or XDI/JSON "short notation".
+1. The addresses of link contracts do NOT change, i.e. XDI clients refer to link contracts the same way before and after the shift.
+
 ## Manual process 1 ("editing")
 
 To convert a single not very large graph, the following process should be used.
