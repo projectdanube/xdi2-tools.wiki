@@ -80,7 +80,7 @@ The term **"new XDI2"** refers to an XDI2 server and/or graph based on the new g
 The following links are useful for this process:
 * An instance of the "old XDI2" web tools: http://xdi2.projectdanube.org/pre-notation-shift/
 * An instance of the "new XDI2" web tools: http://xdi2.projectdanube.org/
-* A snapshot of the "old XDI2" code base: https://github.com/projectdanube/xdi2/tree/snapshot-0.5-pre-link-contract-shift
+* A snapshot of the "old XDI2" code base: https://github.com/projectdanube/xdi2/tree/snapshot-0.5-pre-notation-shift
 * The xdi2-tools: https://github.com/projectdanube/xdi2-tools
 
 ## Client considerations
