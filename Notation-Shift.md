@@ -116,7 +116,7 @@ For large graphs, this process should be used instead of manual process 1.
 1. Migrate the "old XDI2" server environment to "new XDI2".
 1. Start the XDI2 server.
 1. Open the "new XDI2" admin web interface. It should have a function to execute arbitrary messages against a messaging target. Alternatively, it is also possible to send "real" messages using an XDI client.
-1. Using $del messages, remove 1. the /$is$ref/([+]!:0000) "I am" statement, and 2. all known link contracts in the graph.
+1. Using $del messages, remove 1. the /$is$ref/([+]!:uuid:0000) "I am" statement, and 2. all known link contracts in the graph.
 1. Restart the XDI2 server. The BootstrapInterceptor should recreate the standard link contracts.
 1. Manually recreate any non-standard link contracts using $set messages.
 
