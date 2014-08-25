@@ -9,7 +9,7 @@ The **"Notation Shift"** refers to a change to the XDI graph model in which the 
 
 This page describes how XDI graphs can be migrated through the Notation Shift.
 
-## Notations Example
+## Notation Examples
 
 XDI DISPLAY "short notation" (abolished after the shift):
 
