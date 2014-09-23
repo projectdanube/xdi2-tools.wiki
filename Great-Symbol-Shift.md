@@ -6,7 +6,7 @@ The **"Great Symbol Shift"** refers to a change to the XDI graph model in which 
 * **+ -> #**
 * **# -> @**
 
-This page describes how XDI graph can be migrated through the Great Symbol Shift.
+This page describes how XDI graphs can be migrated through the Great Symbol Shift.
 
 ## Resources
 
