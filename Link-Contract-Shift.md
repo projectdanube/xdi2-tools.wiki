@@ -14,8 +14,8 @@ The term **"old XDI2"** refers to an XDI2 server and/or graph that still uses th
 The term **"new XDI2"** refers to an XDI2 server and/or graph that uses **inner roots** for link contracts.
 
 The following links are useful for this process:
-* An instance of the "old XDI2" web tools: http://xdi2.projectdanube.org/pre-link-contract-shift/
-* An instance of the "new XDI2" web tools: http://xdi2.projectdanube.org/
+* An instance of the "old XDI2" web tools: http://server.xdi2.org/pre-link-contract-shift/
+* An instance of the "new XDI2" web tools: http://server.xdi2.org/
 * A snapshot of the "old XDI2" code base: https://github.com/projectdanube/xdi2/tree/snapshot-0.4-pre-link-contract-shift
 * The xdi2-tools: https://github.com/projectdanube/xdi2-tools
 
@@ -25,7 +25,7 @@ To convert a single not very large graph, the following process should be used.
 
 1. Obtain a serialization of the "old XDI2" graph (either "XDI/JSON" or "XDI DISPLAY" format) in a text file or clipboard.
 1. For example, the graph can be copied out of an "old XDI2" admin web interface.
-1. Open the "old XDI2" XDI Converter tool: http://xdi2.projectdanube.org/pre-link-contract-shift/XDIConverter
+1. Open the "old XDI2" XDI Converter tool: http://server.xdi2.org/pre-link-contract-shift/XDIConverter
 1. Paste the graph into the tool
 1. As output format, select "XDI DISPLAY LSHIFT", click Go.
 1. This returns the converted "new XDI2" graph.
