@@ -26,7 +26,7 @@ To convert a single graph, the following process should be used:
 
 1. Obtain a serialization of the "old XDI2" graph (either "XDI/JSON" or "XDI DISPLAY" format) in a text file or clipboard.
 1. For example, the graph can be copied out of an "old XDI2" admin web interface.
-1. Open the "old XDI2" XDI Converter tool: http://xdi2.projectdanube.org/pre-symbol-shift/XDIConverter
+1. Open the "old XDI2" XDI Converter tool: http://server.xdi2.org/pre-symbol-shift/XDIConverter
 1. Paste the graph into the tool
 1. As output format, select "XDI DISPLAY SHIFT", click Go.
 1. This returns the converted "new XDI2" graph.
