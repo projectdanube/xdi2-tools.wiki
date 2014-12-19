@@ -15,8 +15,8 @@ The term **"old XDI2"** refers to an XDI2 server and/or graph that still uses th
 The term **"new XDI2"** refers to an XDI2 server and/or graph that uses the new symbols.
 
 The following links are useful for this process:
-* An instance of the "old XDI2" web tools: http://xdi2.projectdanube.org/pre-symbol-shift/
-* An instance of the "new XDI2" web tools: http://xdi2.projectdanube.org/
+* An instance of the "old XDI2" web tools: http://server.xdi2.org/pre-symbol-shift/
+* An instance of the "new XDI2" web tools: http://server.xdi2.org/
 * A snapshot of the "old XDI2" code base: https://github.com/projectdanube/xdi2/tree/snapshot-0.2-pre-symbol-shift
 * The xdi2-tools: https://github.com/projectdanube/xdi2-tools
 
