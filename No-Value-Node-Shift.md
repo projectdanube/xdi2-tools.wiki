@@ -19,8 +19,8 @@ Graph before the shift
 Graph after the shift
 
 <pre>
-=markus<#name>/&/"Markus Sabadello"
-=markus<#email>/&/"markus.sabadello@gmail.com"
+=markus&lt;#name>&gt;/&amp;/"Markus Sabadello"
+=markus&lt;#email&gt;/&amp;/"markus.sabadello@gmail.com"
 =markus/#friend/=drummond
 </pre>
 
