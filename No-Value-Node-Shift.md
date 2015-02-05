@@ -1,4 +1,4 @@
-**WARNING: This is work-in-progress. Do NOT attempt migrate graphs yet.**
+**WARNING: This is work-in-progress. Do NOT attempt to migrate graphs yet.**
 
 ## Introduction
 
