@@ -11,8 +11,8 @@ This page describes how XDI graphs can be migrated through the No Value Node Shi
 Graph before the shift
 
 <pre>
-=markus<#name>&/&/"Markus Sabadello"
-=markus<#email>&/&/"markus.sabadello@gmail.com"
+=markus&lt;#name>&gt;&amp;/&amp;/"Markus Sabadello"
+=markus&lt;#email&gt;&amp;/&amp;/"markus.sabadello@gmail.com"
 =markus/#friend/=drummond
 </pre>
 
