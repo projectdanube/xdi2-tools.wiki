@@ -8,6 +8,24 @@ The **"Great Symbol Shift"** refers to a change to the XDI graph model in which 
 
 This page describes how XDI graphs can be migrated through the Great Symbol Shift.
 
+## Examples
+
+Before the Great Symbol Shift:
+
+<pre>
+@projectdanube=markus[<+email>]<#0>&/&/"myemail1@test.com"
+@projectdanube=markus[<+email>]<#1>&/&/"myemail2@test.com"
+@projectdanube=markus[<+email>]<#2>&/&/"myemail3@test.com"
+</pre>
+
+After the Great Symbol Shift:
+
+<pre>
++projectdanube=markus[<#email>]<@0>&/&/"myemail1@test.com"
++projectdanube=markus[<#email>]<@1>&/&/"myemail2@test.com"
++projectdanube=markus[<#email>]<@2>&/&/"myemail3@test.com"
+</pre>
+
 ## Resources
 
 The term **"old XDI2"** refers to an XDI2 server and/or graph that still uses the old symbols.
