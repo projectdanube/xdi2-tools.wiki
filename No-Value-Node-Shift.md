@@ -8,7 +8,7 @@ This page describes how XDI graphs can be migrated through the No Value Node Shi
 
 ## Examples
 
-Graph before the shift
+Graph before the No Value Node Shift:
 
 <pre>
 =markus&lt;#name&gt;&amp;/&amp;/"Markus Sabadello"
@@ -16,7 +16,7 @@ Graph before the shift
 =markus/#friend/=drummond
 </pre>
 
-Graph after the shift
+Graph after the No Value Node Shift:
 
 <pre>
 =markus&lt;#name&gt;/&amp;/"Markus Sabadello"
