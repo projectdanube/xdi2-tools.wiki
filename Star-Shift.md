@@ -13,9 +13,9 @@ Graph before the Star Shift:
 <pre>
 (=markus)/$ref/([=]!:uuid:1111)
 ([=]!:uuid:1111)/$is$ref/(=markus)
-[=]!:uuid:1111[&lt;#email>]&lt;!:uuid:1111>&/&/"myemail1@test.com"
-[=]!:uuid:1111[&lt;#email>]&lt;!:uuid:2222>&/&/"myemail2@test.com"
-[=]!:uuid:1111[&lt;#email>]&lt;!:uuid:3333>&/&/"myemail3@test.com"
+[=]!:uuid:1111[&lt;#email>]&lt;!:uuid:1111>/&/"myemail1@test.com"
+[=]!:uuid:1111[&lt;#email>]&lt;!:uuid:2222>/&/"myemail2@test.com"
+[=]!:uuid:1111[&lt;#email>]&lt;!:uuid:3333>/&/"myemail3@test.com"
 </pre>
 
 Graph after the No Value Node Shift:
@@ -23,9 +23,9 @@ Graph after the No Value Node Shift:
 <pre>
 (=markus)/$ref/(=!:uuid:1111)
 (=!:uuid:1111)/$is$ref/(=markus)
-=!:uuid:1111[&lt;#email>]&lt;*!:uuid:1111>&/&/"myemail1@test.com"
-=!:uuid:1111[&lt;#email>]&lt;*!:uuid:2222>&/&/"myemail2@test.com"
-=!:uuid:1111[&lt;#email>]&lt;*!:uuid:3333>&/&/"myemail3@test.com"
+=!:uuid:1111[&lt;#email>]&lt;*!:uuid:1111>/&/"myemail1@test.com"
+=!:uuid:1111[&lt;#email>]&lt;*!:uuid:2222>/&/"myemail2@test.com"
+=!:uuid:1111[&lt;#email>]&lt;*!:uuid:3333>/&/"myemail3@test.com"
 </pre>
 
 ## Resources
