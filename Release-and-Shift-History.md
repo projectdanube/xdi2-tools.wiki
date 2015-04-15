@@ -1,8 +1,10 @@
 This page gives an overview of the various releases and "shifts" of XDI specifications and the XDI2 code base.
 
+Releases up to 0.6 did not yet have formal release notes or issue tracking.
+
 | Release | Download | Information |
 | ------- | -------- | ----------- |
-| release-0.7 | [download](https://github.com/projectdanube/xdi2/releases/tag/release-0.7) | [information](https://github.com/projectdanube/xdi2/wiki/release-0.7) |
+| release-0.7 | download | [information](https://github.com/projectdanube/xdi2/wiki/release-0.7) |
 | release-0.6 | [download](https://github.com/projectdanube/xdi2/wiki/release-0.7) | [information](https://github.com/projectdanube/xdi2/wiki/release-0.6) |
 | release-0.5.1 | [download](https://github.com/projectdanube/xdi2/releases/tag/release-0.5.1) | information |
 | release-0.5 | [download](https://github.com/projectdanube/xdi2/releases/tag/release-0.5) | information |
