@@ -7,6 +7,27 @@ The **"Link Contract Shift"** refers to a change to the XDI graph model in which
 
 This page describes how XDI graphs can be migrated through the Link Contract Shift.
 
+## Examples
+
+Before the Link Contract Shift:
+
+<pre>
+[=]!:uuid:1111$to[=]!:uuid:1111$from$do$if$and/$true/({$from}/$is/[=]!:uuid:1111)
+[=]!:uuid:1111$to[=]!:uuid:1111$from$do$if$and$or/$true/({$msg}<$secret><$token><$valid>&/&/true)
+[=]!:uuid:1111$to[=]!:uuid:1111$from$do$if$and$or/$true/({$msg}<$sig><$valid>&/&/true)
+[=]!:uuid:1111$to[=]!:uuid:1111$from$do/$all/
+</pre>
+
+After the Link Contract Shift:
+
+<pre>
+[=]!:uuid:1111/[=]!:uuid:1111/($do$if$and$or/$true/({$msg}&lt;$secret&gt;&lt;$token&gt;&lt;$valid&gt;&/&/true))
+[=]!:uuid:1111/[=]!:uuid:1111/($do$if$and$or/$true/({$msg}&lt;$sig&gt;&lt;$valid&gt;&/&/true))
+[=]!:uuid:1111/[=]!:uuid:1111/($do/$all/)
+[=]!:uuid:1111/[=]!:uuid:1111/($do$if$and/$true/({$from}/$is/[=]!:uuid:1111))
+
+</pre>
+
 ## Resources
 
 The term **"old XDI2"** refers to an XDI2 server and/or graph that still uses the **$to** and **$from** words for link contracts.
