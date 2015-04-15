@@ -13,17 +13,17 @@ This page describes how XDI graphs can be migrated through the Great Symbol Shif
 Before the Great Symbol Shift:
 
 <pre>
-@projectdanube=markus[<+email>]<#0>&/&/"myemail1@test.com"
-@projectdanube=markus[<+email>]<#1>&/&/"myemail2@test.com"
-@projectdanube=markus[<+email>]<#2>&/&/"myemail3@test.com"
+@projectdanube=markus[&lt;+email>]&lt;#0>&/&/"myemail1@test.com"
+@projectdanube=markus[&lt;+email>]&lt;#1>&/&/"myemail2@test.com"
+@projectdanube=markus[&lt;+email>]&lt;#2>&/&/"myemail3@test.com"
 </pre>
 
 After the Great Symbol Shift:
 
 <pre>
-+projectdanube=markus[<#email>]<@0>&/&/"myemail1@test.com"
-+projectdanube=markus[<#email>]<@1>&/&/"myemail2@test.com"
-+projectdanube=markus[<#email>]<@2>&/&/"myemail3@test.com"
++projectdanube=markus[&lt;#email>]&lt;@0>&/&/"myemail1@test.com"
++projectdanube=markus[&lt;#email>]&lt;@1>&/&/"myemail2@test.com"
++projectdanube=markus[&lt;#email>]&lt;@2>&/&/"myemail3@test.com"
 </pre>
 
 ## Resources
