@@ -1,6 +1,6 @@
-This page gives an overview of the various releases and "shifts" of XDI specifications and the XDI2 code base.
+This page gives an overview of the release and branch history of the XDI2 code base.
 
-Releases up to 0.6 did not yet have formal release notes or issue tracking.
+Note that releases up to 0.6 did not yet have formal release notes or issue tracking.
 
 | Release | Download | Information |
 | ------- | -------- | ----------- |
