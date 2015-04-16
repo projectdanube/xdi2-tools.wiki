@@ -18,7 +18,7 @@ Graph before the Star Shift:
 [=]!:uuid:1111[&lt;#email>]&lt;!:uuid:3333>/&/"myemail3@test.com"
 </pre>
 
-Graph after the No Value Node Shift:
+Graph after the Star Shift:
 
 <pre>
 (=markus)/$ref/(=!:uuid:1111)
