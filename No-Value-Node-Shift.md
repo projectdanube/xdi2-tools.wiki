@@ -1,5 +1,3 @@
-**WARNING: This is work-in-progress. Do NOT attempt to migrate graphs yet.**
-
 ## Introduction
 
 The **"No Value Node Shift"** abolishes **value context nodes**. This affects the core graph model, storage, and serialization formats.
