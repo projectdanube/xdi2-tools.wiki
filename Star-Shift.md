@@ -16,12 +16,6 @@ The following links are useful for this process:
 * A snapshot of the "old XDI2" code base: https://github.com/projectdanube/xdi2/tree/snapshot-0.7-pre-star-shift
 * The xdi2-tools: https://github.com/projectdanube/xdi2-tools
 
-## Release considerations
-
-Need to create releases for: xdi2, xdi2-tools
-
-Also for xdi-js
-
 ## Manual process ("editing")
 
 To convert a single not very large graph, the following process should be used.
