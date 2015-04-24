@@ -1,26 +1,6 @@
 ## Introduction
 
-The **"No Value Node Shift"** abolishes **value context nodes**. This affects the core graph model, storage, and serialization formats.
-
-This page describes how XDI graphs can be migrated through the No Value Node Shift.
-
-## Examples
-
-Graph before the No Value Node Shift:
-
-<pre>
-=markus&lt;#name&gt;&amp;/&amp;/"Markus Sabadello"
-=markus&lt;#email&gt;&amp;/&amp;/"markus.sabadello@gmail.com"
-=markus/#friend/=drummond
-</pre>
-
-Graph after the No Value Node Shift:
-
-<pre>
-=markus&lt;#name&gt;/&amp;/"Markus Sabadello"
-=markus&lt;#email&gt;/&amp;/"markus.sabadello@gmail.com"
-=markus/#friend/=drummond
-</pre>
+This page describes how XDI graphs can be migrated through the **"No Value Node Shift"** using **xdi2-tools**. For more information about this shift, see [no-value-node](https://github.com/projectdanube/xdi2/wiki/no-value-node) on the main XDI2 wiki.
 
 ## Resources
 
