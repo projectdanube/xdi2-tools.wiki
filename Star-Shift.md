@@ -2,31 +2,7 @@
 
 ## Introduction
 
-The **"Star Shift"** changes the semantics of the **!** character from being a "context symbol" to being the "immutability symbol" that may appear after any context symbol. This also changes the format of "cloud numbers". Related to the Star Shift, another change is that peer roots may only contain a single contextual arc, e.g. **(=!:uuid:1111)** instead of **([=]!:uuid:1111)**.
-
-This page describes how XDI graphs can be migrated through the Star Shift.
-
-## Examples
-
-Graph before the Star Shift:
-
-<pre>
-(=markus)/$ref/([=]!:uuid:1111)
-([=]!:uuid:1111)/$is$ref/(=markus)
-[=]!:uuid:1111[&lt;#email>]&lt;!:uuid:1111>/&/"myemail1@test.com"
-[=]!:uuid:1111[&lt;#email>]&lt;!:uuid:2222>/&/"myemail2@test.com"
-[=]!:uuid:1111[&lt;#email>]&lt;!:uuid:3333>/&/"myemail3@test.com"
-</pre>
-
-Graph after the Star Shift:
-
-<pre>
-(=markus)/$ref/(=!:uuid:1111)
-(=!:uuid:1111)/$is$ref/(=markus)
-=!:uuid:1111[&lt;#email>]&lt;*!:uuid:1111>/&/"myemail1@test.com"
-=!:uuid:1111[&lt;#email>]&lt;*!:uuid:2222>/&/"myemail2@test.com"
-=!:uuid:1111[&lt;#email>]&lt;*!:uuid:3333>/&/"myemail3@test.com"
-</pre>
+This page describes how XDI graphs can be migrated through the **"Star Shift"** using **xdi2-tools**. For more information about this shift, see [star-shift](https://github.com/projectdanube/xdi2/wiki/star-shift) on the main XDI2 wiki.
 
 ## Resources
 
