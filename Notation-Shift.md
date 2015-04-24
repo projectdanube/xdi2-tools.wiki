@@ -21,12 +21,6 @@ For XDI clients the following considerations apply:
 1. XDI clients have to make sure they are sending XDI messages in either one of the supported formats after the shift, i.e. either what used be XDI DISPLAY "normal notation", or XDI/JSON "short notation".
 1. The addresses of link contracts do NOT change, i.e. XDI clients refer to link contracts the same way before and after the shift.
 
-## Release considerations
-
-Need to create releases for: xdi2, xdi2-mongodb, xdi2-tools, sdk-csp, rn-registration-service, rn-member-graph-service
-
-Also for xdi-js
-
 ## Manual process 1 ("editing")
 
 To convert a single not very large graph, the following process should be used.
