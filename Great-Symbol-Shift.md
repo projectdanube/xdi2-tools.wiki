@@ -1,30 +1,6 @@
 ## Introduction
 
-The **"Great Symbol Shift"** refers to a change to the XDI graph model in which context symbols have changed as follows:
-
-* **@ -> +**
-* **+ -> #**
-* **# -> @**
-
-This page describes how XDI graphs can be migrated through the Great Symbol Shift.
-
-## Examples
-
-Before the Great Symbol Shift:
-
-<pre>
-@projectdanube=markus[&lt;+email>]&lt;#0>&/&/"myemail1@test.com"
-@projectdanube=markus[&lt;+email>]&lt;#1>&/&/"myemail2@test.com"
-@projectdanube=markus[&lt;+email>]&lt;#2>&/&/"myemail3@test.com"
-</pre>
-
-After the Great Symbol Shift:
-
-<pre>
-+projectdanube=markus[&lt;#email>]&lt;@0>&/&/"myemail1@test.com"
-+projectdanube=markus[&lt;#email>]&lt;@1>&/&/"myemail2@test.com"
-+projectdanube=markus[&lt;#email>]&lt;@2>&/&/"myemail3@test.com"
-</pre>
+This page describes how XDI graphs can be migrated through the **"Great Symbol Shift"** using **xdi2-tools**. For more information about this shift, see [great-symbol-shift](https://github.com/projectdanube/xdi2/wiki/great-symbol-shift) on the main XDI2 wiki.
 
 ## Resources
 
