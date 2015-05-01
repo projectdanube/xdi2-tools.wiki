@@ -39,7 +39,7 @@ To convert all graphs known to an XDI2 server, the following process should be u
 1. Launch xdi2-tools with the following parameters: backup-graphs mybackup.zip text/xdistarshift [path-to-applicationContext.xml]
 1. This should output the file mybackup.zip, containing serialized "new XDI2" graphs
 1. Look into the .zip file, make sure it contains the expected number of graphs, and open a few of them to see if they look good
-1. Rename the graph files inside the .zip file, e.g. [=]!:uuid:05a4128d-9609~-8719-f26d0148434f.xdi -> =!:uuid:05a4128d-9609~-8719-f26d0148434f.xdi
+1. Rename the graph files inside the .zip file, e.g. [=]!:uuid:b84bec65-48e6-45d3-9dae-a21bcbd26758.xdi -> =!:uuid:b84bec65-48e6-45d3-9dae-a21bcbd26758.xdi
 1. Stop the XDI2 server, and migrate the "old XDI2" server environment to "new XDI2".
 1. Manually clear the contents of the persistence layer (e.g. MongoDB).
 1. Launch xdi2-tools with the following parameters: restore-graphs mybackup.zip [path-to-applicationContext.xml]
