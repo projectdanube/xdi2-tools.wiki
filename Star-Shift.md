@@ -1,5 +1,3 @@
-**WARNING: This is work-in-progress. Do NOT attempt to migrate graphs yet.**
-
 ## Introduction
 
 This page describes how XDI graphs can be migrated through the **"Star Shift"** using **xdi2-tools**. For more information about this shift, see [star-shift](https://github.com/projectdanube/xdi2/wiki/star-shift) on the main XDI2 wiki.
