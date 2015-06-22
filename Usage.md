@@ -4,6 +4,7 @@
 	   list-messaging-target-factorys [path-to-applicationContext.xml]
 	   list-messaging-targets [path-to-applicationContext.xml]
 	   dump-graph request-path [mime-type] [path-to-applicationContext.xml]
+	   load-graph request-path [path-to-applicationContext.xml]
 	   backup-graphs filename [mime-type] [path-to-applicationContext.xml]
 	   restore-graphs filename [path-to-applicationContext.xml]
 	   rebuild-graphs [mime-type] [path-to-applicationContext.xml]
